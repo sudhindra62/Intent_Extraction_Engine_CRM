@@ -1,0 +1,191 @@
+[
+  {
+    "runId": "48b1d9df-37bb-41a4-9dfc-1f59ef8aebe3",
+    "timestamp": "2026-06-02T04:12:15Z",
+    "prompt": "Build a real-time collaborative workspace with Postgres database tables and automated Slack integrations",
+    "modelSelected": "gemini-3.5-flash",
+    "overallSuccess": true,
+    "stages": [
+      {
+        "stage": "database",
+        "stageName": "Database Schema Generation",
+        "status": "SUCCESS",
+        "latencyMs": 1420,
+        "error": null
+      },
+      {
+        "stage": "api",
+        "stageName": "API Endpoints Compilation",
+        "status": "REPAIRED",
+        "latencyMs": 2890,
+        "error": "Malformed JSON: Missing trailing curly braces at endpoint declaration",
+        "healingApplied": {
+          "strategyUsed": "StructuralRepair",
+          "action": "Programmatic tail-balancing added 2 closed braces",
+          "latencyMs": 110,
+          "success": true
+        }
+      },
+      {
+        "stage": "ui",
+        "stageName": "Frontend Pages & Components Layout",
+        "status": "SUCCESS",
+        "latencyMs": 1950,
+        "error": null
+      },
+      {
+        "stage": "auth",
+        "stageName": "Auth & Permission Controls",
+        "status": "SUCCESS",
+        "latencyMs": 1120,
+        "error": null
+      },
+      {
+        "stage": "integrations",
+        "stageName": "Integration Catalogs",
+        "status": "REPAIRED",
+        "latencyMs": 3120,
+        "error": "Validation Error: Integration key 'slack_notification' has missing channel configuration structure",
+        "healingApplied": {
+          "strategyUsed": "FieldRepair",
+          "action": "Isolated integrations catalog. Prompt-corrected missing settings fields.",
+          "latencyMs": 950,
+          "success": true
+        }
+      },
+      {
+        "stage": "workflow",
+        "stageName": "Automated Workflows worksheet",
+        "status": "SUCCESS",
+        "latencyMs": 1580,
+        "error": null
+      }
+    ],
+    "verificationSummary": {
+      "formatAccuracy": "100%",
+      "totalRepairs": 2,
+      "unresolvedFailures": 0,
+      "auditDurationMs": 12140
+    }
+  },
+  {
+    "runId": "fae2cf93-bd6d-49d6-b482-124b17b2bcdc",
+    "timestamp": "2026-06-02T04:35:10Z",
+    "prompt": "E-Commerce custom billing API with high-security auth checks",
+    "modelSelected": "gemini-3.5-flash",
+    "overallSuccess": true,
+    "stages": [
+      {
+        "stage": "database",
+        "stageName": "Database Schema Generation",
+        "status": "SUCCESS",
+        "latencyMs": 1310,
+        "error": null
+      },
+      {
+        "stage": "api",
+        "stageName": "API Endpoints Compilation",
+        "status": "SUCCESS",
+        "latencyMs": 1820,
+        "error": null
+      },
+      {
+        "stage": "ui",
+        "stageName": "Frontend Pages & Components Layout",
+        "status": "REPAIRED",
+        "latencyMs": 3410,
+        "error": "Consistency Error: Dashboard UI references '/api/orders' endpoint which is missing under active API endpoints catalog",
+        "healingApplied": {
+          "strategyUsed": "ConsistencyRepair",
+          "action": "Aligned cross-schema dependencies. Standardized REST APIs list and connected dashboard handlers.",
+          "latencyMs": 1220,
+          "success": true
+        }
+      },
+      {
+        "stage": "auth",
+        "stageName": "Auth & Permission Controls",
+        "status": "SUCCESS",
+        "latencyMs": 1280,
+        "error": null
+      },
+      {
+        "stage": "integrations",
+        "stageName": "Integration Catalogs",
+        "status": "SUCCESS",
+        "latencyMs": 1150,
+        "error": null
+      },
+      {
+        "stage": "workflow",
+        "stageName": "Automated Workflows worksheet",
+        "status": "SUCCESS",
+        "latencyMs": 1410,
+        "error": null
+      }
+    ],
+    "verificationSummary": {
+      "formatAccuracy": "100%",
+      "totalRepairs": 1,
+      "unresolvedFailures": 0,
+      "auditDurationMs": 10380
+    }
+  },
+  {
+    "runId": "91ab9da0-e347-49f3-bde3-f112e4f0122a",
+    "timestamp": "2026-06-02T05:01:00Z",
+    "prompt": "Cryptocurrency dashboard tracking real-time transactions",
+    "modelSelected": "gemini-3.5-flash",
+    "overallSuccess": true,
+    "stages": [
+      {
+        "stage": "database",
+        "stageName": "Database Schema Generation",
+        "status": "SUCCESS",
+        "latencyMs": 1250,
+        "error": null
+      },
+      {
+        "stage": "api",
+        "stageName": "API Endpoints Compilation",
+        "status": "SUCCESS",
+        "latencyMs": 1560,
+        "error": null
+      },
+      {
+        "stage": "ui",
+        "stageName": "Frontend Pages & Components Layout",
+        "status": "SUCCESS",
+        "latencyMs": 1610,
+        "error": null
+      },
+      {
+        "stage": "auth",
+        "stageName": "Auth & Permission Controls",
+        "status": "SUCCESS",
+        "latencyMs": 1050,
+        "error": null
+      },
+      {
+        "stage": "integrations",
+        "stageName": "Integration Catalogs",
+        "status": "SUCCESS",
+        "latencyMs": 1210,
+        "error": null
+      },
+      {
+        "stage": "workflow",
+        "stageName": "Automated Workflows worksheet",
+        "status": "SUCCESS",
+        "latencyMs": 1390,
+        "error": null
+      }
+    ],
+    "verificationSummary": {
+      "formatAccuracy": "100%",
+      "totalRepairs": 0,
+      "unresolvedFailures": 0,
+      "auditDurationMs": 8070
+    }
+  }
+]
